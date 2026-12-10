@@ -1,6 +1,6 @@
 name: Inspect and recover mod
 
-on:
+on: name: Inspect and recover mod
   workflow_dispatch:
 
 jobs:
