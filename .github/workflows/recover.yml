@@ -1,4 +1,4 @@
-name: Recover original mod sources
+name: Inspect and recover mod
 
 on:
   workflow_dispatch:
@@ -16,17 +16,26 @@ jobs:
           distribution: temurin
           java-version: '21'
 
+      - name: Inspect original JAR
+        run: |
+          echo "=== JAR CONTENTS ==="
+          jar tf kineticfirstperson-1.0.0.jar | tee jar-contents.txt
+          echo "=== CLASS COUNT ==="
+          jar tf kineticfirstperson-1.0.0.jar | grep -c '\.class$' || true
+
       - name: Download Vineflower
         run: |
           curl -L https://repo1.maven.org/maven2/org/vineflower/vineflower/1.12.0/vineflower-1.12.0.jar -o vineflower.jar
 
-      - name: Decompile original mod
+      - name: Decompile
         run: |
-          mkdir -p recovered
+          mkdir recovered
           java -jar vineflower.jar --folder kineticfirstperson-1.0.0.jar recovered
 
-      - name: Upload recovered Java sources
+      - name: Upload inspection and recovered files
         uses: actions/upload-artifact@v4
         with:
-          name: kinetic-recovered-sources
-          path: recovered/
+          name: kinetic-recovery-check
+          path: |
+            recovered/
+            jar-contents.txt
