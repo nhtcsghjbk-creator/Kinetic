@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "kineticfirstperson",
+  "version": "1.0.0",
+  "name": "Kinetic First Person",
+  "description": "Client-side first-person hand physics and animation for Fabric 1.21.11.",
+  "authors": ["OriMind"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["dev.orimind.kinetic.KineticFirstPerson"],
+    "client": ["dev.orimind.kinetic.KineticFirstPersonClient"]
+  },
+  "mixins": ["kineticfirstperson.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "fabric-api": ">=0.141.7",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

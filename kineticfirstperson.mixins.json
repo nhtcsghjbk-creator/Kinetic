@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.orimind.kinetic.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["HeldItemRendererMixin", "GameRendererMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

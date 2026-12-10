@@ -1,0 +1,16 @@
+{
+  "key.category.kineticfirstperson.general": "Kinetic First Person",
+  "key.kineticfirstperson.open_gui": "Open Kinetic Menu",
+  "kinetic.gui.title": "Kinetic First Person",
+  "kinetic.tab.physics": "Hand Physics",
+  "kinetic.tab.preview": "Animation Editor",
+  "kinetic.tab.mixer": "Per-Item Mixer",
+  "kinetic.tab.profiles": "Profiles",
+  "kinetic.slider.hand_mass": "Hand Mass",
+  "kinetic.slider.wrist_stiffness": "Wrist Stiffness",
+  "kinetic.slider.damping": "Damping Ratio",
+  "kinetic.slider.torque": "Mouse Torque",
+  "kinetic.slider.landing": "Landing Impact",
+  "kinetic.slider.bobbing": "Bobbing Scale",
+  "kinetic.toggle.enabled": "Physics Enabled"
+}
